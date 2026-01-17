@@ -1,0 +1,55 @@
+.eco-card h2{
+    max-width: 1140px;
+    margin: 35px auto 24px;
+    text-align: center;
+}
+.c-box{
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+}
+.card{
+    width: 330px;
+    height: 475px;
+    padding-top: 1px;
+    border-radius: 8px;
+}
+.ca-co{
+    margin: 16px 15px;
+}
+.ca-co h3, h2{
+    margin: 5px 0;
+}
+.card img{
+    width: 100%;
+}
+.p-hl{
+    font-size: 35px;
+}
+.p-h2{
+    font-size: 25px;
+    color: #E02C6D;
+}
+.rating img{
+    width: 11px;
+    height: 11px;
+}
+.rating p{
+    font-size: 15px;
+    margin: 0;
+}
+.rating{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.p-dis{
+    margin-top: 10px;
+    line-height: 15px;
+}
+.card{
+    box-shadow: 0 0 40px 0 rgba(0, 0, 0, 0.15);
+}

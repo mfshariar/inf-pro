@@ -1,0 +1,11 @@
+.branding-card{
+    margin-top: 35px;
+}
+.logo-card{
+    display: flex;
+    justify-content: space-around;
+    /* border: 1px solid salmon; */
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 16px 0;
+}

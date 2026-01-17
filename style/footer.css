@@ -1,0 +1,14 @@
+#footer{
+    height: 240px;
+    background-color: #0A0826;
+}
+.footer-con{
+    max-width: 1140px;
+    margin: auto;
+    text-align: center;
+    color: white;
+    padding: 60px;
+}
+.footer-con h2{
+    font-size: 35px;
+}

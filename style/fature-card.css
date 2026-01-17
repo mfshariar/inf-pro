@@ -1,0 +1,17 @@
+.fature-card{
+    max-width: 1140px;
+    margin: 50px auto;
+    /* border: 1px solid black; */
+}
+.f-contant{
+    display: flex;
+    gap: 40px;
+    padding: 20px 0;
+    align-items: center;
+}
+.contant-writting{
+    padding: 10px 0;
+}
+.contant-writting p{
+    width: 500px;
+}
